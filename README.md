@@ -12,3 +12,6 @@ currently these are
 
 Contains code from https://github.com/xuebinqin/U-2-Net/: `u2net.py` and extracts from https://github.com/LAION-AI/aesthetic-predictor.
 Model weights: https://drive.google.com/file/d/1ao1ovG1Qtx4b7EoskHXmi2E9rp5CHLcZ/view?usp=sharing
+
+
+Blog article can be found [here](www.storymelange.com/posts/projects/recipescanner/thumbnail_optimization.html)
