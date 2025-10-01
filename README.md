@@ -15,3 +15,9 @@ Model weights: https://drive.google.com/file/d/1ao1ovG1Qtx4b7EoskHXmi2E9rp5CHLcZ
 
 
 Blog article can be found [here](www.storymelange.com/posts/projects/recipescanner/thumbnail_optimization.html)
+
+
+## Text or Image
+Uses [Doclayout-YOLO](https://github.com/opendatalab/DocLayout-YOLO)
+
+Blog articles are [here]() and [here]()
