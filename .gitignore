@@ -4,3 +4,4 @@
 /text_or_image/data/
 /text_or_image/pictures/
 /text_or_image/models/model.pth
+/.env
