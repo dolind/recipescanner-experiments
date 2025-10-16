@@ -20,5 +20,5 @@ Blog article can be found [here](www.storymelange.com/posts/projects/recipescann
 ## Text or Image
 Uses [Doclayout-YOLO](https://github.com/opendatalab/DocLayout-YOLO)
 
-Blog articles are [here](www.storymelange.com/posts/projects/recipescanner/text_or_image_classification.html) 
+Blog articles are [here](www.storymelange.com/posts/projects/recipescanner/text_or_image_page.html) 
 and [here](www.storymelange.com/posts/projects/recipescanner/text_or_image_pt2.html)
