@@ -6,8 +6,9 @@ former recipescanner are developed
 currently these are
 
 - thumbnail optimizer: how to find the best thumbnail
-
-
+- text or image: should we run expensive OCR or just do a thumbnail
+- how to detect multiple recipes on one page
+- 
 ## Thumbnail Optimizer
 
 Contains code from https://github.com/xuebinqin/U-2-Net/: `u2net.py` and extracts from https://github.com/LAION-AI/aesthetic-predictor.
@@ -22,3 +23,7 @@ Uses [Doclayout-YOLO](https://github.com/opendatalab/DocLayout-YOLO)
 
 Blog articles are [here](www.storymelange.com/posts/projects/recipescanner/text_or_image_page.html) 
 and [here](www.storymelange.com/posts/projects/recipescanner/text_or_image_pt2.html)
+
+## Page Segmentation
+
+Blog article is [here](www.storymelange.com/posts/projects/recipescanner/page_segmentation.html) 
